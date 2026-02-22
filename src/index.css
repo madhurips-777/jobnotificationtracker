@@ -1,0 +1,103 @@
+:root {
+  /* Colors */
+  --bg-color: #F7F6F3;
+  --text-primary: #1A1A1A;
+  --text-secondary: #5F5F5F;
+  --accent-color: #8B0000;
+  --border-color: #E0DFDB;
+  --white: #FFFFFF;
+
+  /* Spacing Scale */
+  --space-xs: 8px;
+  --space-s: 16px;
+  --space-m: 24px;
+  --space-l: 40px;
+  --space-xl: 64px;
+
+  /* Typography */
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: var(--font-sans);
+  color: var(--text-primary);
+  background-color: var(--bg-color);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: opacity 0.2s ease;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  outline: none;
+  font-family: var(--font-sans);
+  transition: all 0.2s ease;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 var(--space-m);
+}
+
+/* Common Layouts */
+.section {
+  padding: var(--space-xl) 0;
+}
+
+.flex {
+  display: flex;
+}
+
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gap-s { gap: var(--space-s); }
+.gap-m { gap: var(--space-m); }
+
+/* Premium Empty State */
+.empty-state {
+  text-align: center;
+  padding: var(--space-xl) 0;
+  color: var(--text-secondary);
+}
+
+.empty-state h2 {
+  margin-bottom: var(--space-s);
+  color: var(--text-primary);
+}
